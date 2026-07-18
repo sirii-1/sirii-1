@@ -1,16 +1,52 @@
-## Hi there 👋
+# Siri Chandana
 
-<!--
-**sirii-1/sirii-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building technology that creates impact.
 
-Here are some ideas to get you started:
+Electronics and Communication Engineering Undergraduate at the Indian Institute of Information Technology Guwahati.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+I am an undergraduate engineering student with a strong interest in software engineering, artificial intelligence, machine learning, and research. I enjoy designing and developing reliable software solutions while continuously strengthening my technical foundation through hands-on projects, independent learning, and problem-solving.
+
+I believe technology should address meaningful real-world challenges. I am committed to continuous learning and enjoy exploring new technologies, frameworks, and development practices that enhance my understanding of modern software engineering.
+
+## Technical Skills
+
+### Programming Languages
+
+- Python
+- Java
+- C
+- SQL
+- JavaScript
+- HTML
+
+### Frameworks
+
+- React.js
+- Spring Boot
+
+### Tools
+
+- Git
+- GitHub
+- MATLAB
+
+## Areas of Interest
+
+- Software Engineering
+- Artificial Intelligence
+- Machine Learning
+- Full-Stack Development
+- Research and Innovation
+- Embedded Systems
+
+## Current Focus
+
+I am currently strengthening my understanding of data structures and algorithms, software engineering principles, full-stack application development, and machine learning while building projects that enhance my technical expertise and problem-solving skills.
+
+## Connect
+
+**LinkedIn**
+
+www.linkedin.com/in/siri-chandana-593ab340b/
